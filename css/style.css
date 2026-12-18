@@ -67,3 +67,9 @@
 .spotlight-card:hover::before {
     opacity: 1;
 }
+/* Fix white border flash on page reload */
+.nav-btn {
+    border-color: #1f1f26;
+    background-color: #121216;
+    color: #d4d4d8;
+}
